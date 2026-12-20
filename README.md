@@ -6,6 +6,7 @@ AI Operations Lead and Systems Architect in São Paulo, Brazil. I build applied 
 
 ## Start here
 
+- [agent-receipts](https://github.com/ericknas85/agent-receipts): your agent said done, show receipts. Local proof gate that blocks false completion until fresh verification exists after the final edit.
 - [antigravity-quota-radar](https://github.com/ericknas85/antigravity-quota-radar): warn-first quota monitor, burn-rate forecast and pre-prompt estimator for Google Antigravity, with a reproducible benchmark and declared assumptions.
 - [open-youtube-factory](https://github.com/ericknas85/open-youtube-factory): automated bilingual YouTube channel factory, long-form plus Shorts, running locally at $0/month with free APIs and a hard anti-cost guard.
 - [ops-agent-skills](https://github.com/ericknas85/ops-agent-skills): agent skills for business operations, process mapping, Make, SOPs, ROI and LGPD.
